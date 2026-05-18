@@ -26,3 +26,7 @@ emmake make
 python3 -m http.server 8080
 # Open http://localhost:8080/long.html
 ```
+
+## Demo
+
+https://github.com/user-attachments/assets/6197c04a-be6d-44e9-b72e-6fc84ecdb448
